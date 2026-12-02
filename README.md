@@ -1,6 +1,6 @@
 # Danniel Henrique
 
-Estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor, com foco em Salesforce .
+Estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor em formação, com foco em Salesforce.
 
 Atualmente, desenvolvo projetos práticos para aprofundar meus conhecimentos em desenvolvimento Salesforce, lógica de programação e construção de aplicações.
 
